@@ -3,3 +3,5 @@ Kao is a desktop AI companion for Windows, represented by a small pixel-art masc
 Its architecture follows a modular approach, allowing each feature to evolve independently. The goal is to create an intelligent, customizable companion that is always available on your desktop.
 
 **Kao is more than just a chatbot: it's an evolving desktop companion.**
+
+by Loditos11
